@@ -1,0 +1,6 @@
+@EFCoreDBFirstDemo_HostAddress = http://localhost:5274
+
+GET {{EFCoreDBFirstDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
